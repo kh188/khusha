@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Khushnura Gayratova — Dasturchi & Animator</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Custom animations (Tailwind + small custom keyframes) */
+    @keyframes floatY { 0%{transform:translateY(0)}50%{transform:translateY(-8px)}100%{transform:translateY(0)} }
+    @keyframes shine { 0%{background-position:-200% 0}100%{background-position:200% 0} }
+
+    .animate-float { animation: floatY 4s ease-in-out infinite; }
+    .bg-shine { background: linear-gradient(90deg, rgba(255,255,255,0.06) 0, rgba(255,255,255,0.18) 50%, rgba(255,255,255,0.06) 100%); background-size: 200% 100%; animation: shine 2.5s linear infinite; }
+
+    /* small glass blur fallback for older browsers */
+    .glass { background-color: rgba(255,255,255,0.06); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
+  </style>
+</head>
+<body class="min-h-screen bg-gradient-to-b from-indigo-900 via-purple-900 to-black text-white antialiased">
+
+  <!-- NAV -->
+  <header class="max-w-6xl mx-auto p-6 flex items-center justify-between">
+    <div class="flex items-center gap-4">
+      <div class="w-12 h-12 rounded-full bg-gradient-to-br from-pink-500 to-yellow-400 flex items-center justify-center text-black font-bold">KG</div>
+      <div>
+        <h1 class="text-xl font-semibold">Khushnura Gayratova</h1>
+        <p class="text-sm text-indigo-200">Dasturchi · Animator</p>
+      </div>
+    </div>
+    <nav class="hidden md:flex gap-6 text-sm text-indigo-100/80">
+      <a href="#about" class="hover:underline">Haqqimda</a>
+      <a href="#projects" class="hover:underline">Loyihalar</a>
+      <a href="#skills" class="hover:underline">Ko'nikmalar</a>
+      <a href="#contact" class="hover:underline">Bog'lanish</a>
+    </nav>
+    <div class="md:hidden"> <!-- mobile menu placeholder -->
+      <button aria-label="menu" class="p-2 bg-white/5 rounded">☰</button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="max-w-6xl mx-auto px-6 py-12 grid md:grid-cols-2 gap-10 items-center">
+    <div>
+      <div class="inline-flex items-center gap-3 mb-4">
+        <span class="px-3 py-1 rounded-full text-xs font-medium bg-emerald-500/20 text-emerald-300">Assalomu alaykum — men dasturchiman</span>
+      </div>
+      <h2 class="text-4xl md:text-5xl font-extrabold leading-tight">Khushnura Gayratova
+        <span class="block text-lg font-medium text-indigo-200 mt-3">Veb-saytlar, interaktiv animatsiyalar va UI/UX</span>
+      </h2>
+      <p class="mt-6 text-indigo-100/80">Men front-end dasturchiman — animatsiyalarga boy, Tailwind bilan mukammal ishlayman. Loyihalarim toza, tez va mobilga mos.</p>
+
+      <div class="mt-8 flex gap-4">
+        <a href="#projects" class="px-5 py-3 rounded-2xl bg-gradient-to-r from-pink-500 to-yellow-400 text-black font-semibold shadow-lg transform hover:scale-105 transition">Loyihalarimni ko'rish</a>
+        <a href="#contact" class="px-5 py-3 rounded-2xl border border-white/10 glass">Bog'lanish</a>
+      </div>
+
+      <div class="mt-8 grid grid-cols-3 gap-3">
+        <div class="glass p-3 rounded-xl text-center">
+          <p class="text-2xl font-bold">5+</p>
+          <p class="text-xs text-indigo-200/80">Yil tajriba</p>
+        </div>
+        <div class="glass p-3 rounded-xl text-center">
+          <p class="text-2xl font-bold">30+</p>
+          <p class="text-xs text-indigo-200/80">Loyihalar</p>
+        </div>
+        <div class="glass p-3 rounded-xl text-center">
+          <p class="text-2xl font-bold">UI/Anim</p>
+          <p class="text-xs text-indigo-200/80">Asosiy yo'nalish</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="relative">
+      <div class="absolute -left-10 -top-10 w-48 h-48 rounded-full bg-gradient-to-tr from-pink-500 to-indigo-500 opacity-40 blur-3xl animate-float"></div>
+      <div class="bg-gradient-to-b from-white/5 to-white/2 p-6 rounded-3xl glass shadow-2xl">
+        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=800&q=60" alt="profile" class="rounded-xl w-full object-cover h-64" />
+        <div class="mt-4">
+          <h3 class="font-bold">Hi! Men Khushnura 👋</h3>
+          <p class="text-sm text-indigo-200/80 mt-2">Dasturlash va animatsiyalar orqali ishlashni yaxshi ko'raman — React, Tailwind, hamda CSS animatsiyalari bilan.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="max-w-6xl mx-auto px-6 py-8">
+    <h3 class="text-2xl font-semibold mb-6">Ko'nikmalar</h3>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="p-6 rounded-xl glass">
+        <h4 class="font-bold">Front-end</h4>
+        <p class="text-sm mt-2 text-indigo-200/80">HTML, CSS, JavaScript, React, Vite</p>
+        <div class="mt-4">
+          <div class="w-full bg-white/6 rounded-full h-2 overflow-hidden">
+            <div class="h-2 rounded-full" style="width:90%"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="p-6 rounded-xl glass">
+        <h4 class="font-bold">Tailwind & Animatsiyalar</h4>
+        <p class="text-sm mt-2 text-indigo-200/80">Tailwind, keyframes, motion, Lottie</p>
+        <div class="mt-4">
+          <div class="w-full bg-white/6 rounded-full h-2 overflow-hidden">
+            <div class="h-2 rounded-full" style="width:95%"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="p-6 rounded-xl glass">
+        <h4 class="font-bold">UX / UI dizayn</h4>
+        <p class="text-sm mt-2 text-indigo-200/80">Figma -> kodga aylantirish</p>
+        <div class="mt-4">
+          <div class="w-full bg-white/6 rounded-full h-2 overflow-hidden">
+            <div class="h-2 rounded-full" style="width:85%"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="max-w-6xl mx-auto px-6 py-10">
+    <h3 class="text-2xl font-semibold mb-6">Tanlangan loyihalar</h3>
+    <div class="grid gap-6 grid-cols-1 md:grid-cols-3">
+
+      <!-- card 1 -->
+      <article class="rounded-xl overflow-hidden shadow-xl transform hover:-translate-y-2 transition bg-gradient-to-br from-indigo-800 to-purple-800">
+        <div class="p-5">
+          <div class="h-40 bg-white/5 rounded-lg flex items-center justify-center"> 
+            <div class="text-center">
+              <h4 class="font-bold">Animatsion Dashboard</h4>
+              <p class="text-sm mt-2 text-indigo-200/80">Interaktiv charts va micro-interactions.</p>
+            </div>
+          </div>
+          <div class="mt-4 flex items-center justify-between">
+            <div class="text-xs text-indigo-200/80">React • Tailwind</div>
+            <div class="text-sm font-medium">View</div>
+          </div>
+        </div>
+      </article>
+
+      <!-- card 2 -->
+      <article class="rounded-xl overflow-hidden shadow-xl transform hover:-translate-y-2 transition bg-gradient-to-br from-pink-700 to-amber-500">
+        <div class="p-5">
+          <div class="h-40 bg-white/5 rounded-lg flex items-center justify-center"> 
+            <div class="text-center">
+              <h4 class="font-bold">Portfel Sayti</h4>
+              <p class="text-sm mt-2 text-indigo-900/70">Responsive, animation-heavy portfolio template.</p>
+            </div>
+          </div>
+          <div class="mt-4 flex items-center justify-between">
+            <div class="text-xs text-indigo-900/70">HTML • Tailwind</div>
+            <div class="text-sm font-medium">Demo</div>
+          </div>
+        </div>
+      </article>
+
+      <!-- card 3 -->
+      <article class="rounded-xl overflow-hidden shadow-xl transform hover:-translate-y-2 transition bg-gradient-to-br from-emerald-700 to-teal-500">
+        <div class="p-5">
+          <div class="h-40 bg-white/5 rounded-lg flex items-center justify-center"> 
+            <div class="text-center">
+              <h4 class="font-bold">Micro-animations Kit</h4>
+              <p class="text-sm mt-2 text-indigo-900/70">Reusable components with subtle motion.</p>
+            </div>
+          </div>
+          <div class="mt-4 flex items-center justify-between">
+            <div class="text-xs text-indigo-900/70">Components • CSS</div>
+            <div class="text-sm font-medium">Explore</div>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="max-w-4xl mx-auto px-6 py-12">
+    <div class="rounded-2xl p-8 glass">
+      <h3 class="text-2xl font-semibold">Bog'lanish</h3>
+      <p class="text-sm text-indigo-200/80 mt-2">Menga xabar yuboring — hamkorlik yoki savollar bo'lsa.</p>
+
+      <form class="mt-6 grid grid-cols-1 md:grid-cols-2 gap-4">
+        <input type="text" placeholder="Ismingiz" class="p-3 rounded-lg bg-white/5 border border-white/5 focus:outline-none" />
+        <input type="email" placeholder="Email" class="p-3 rounded-lg bg-white/5 border border-white/5 focus:outline-none" />
+        <input type="text" placeholder="Mavzu" class="p-3 rounded-lg bg-white/5 border border-white/5 focus:outline-none md:col-span-2" />
+        <textarea placeholder="Xabar" class="p-3 rounded-lg bg-white/5 border border-white/5 focus:outline-none md:col-span-2" rows="4"></textarea>
+        <button type="submit" class="md:col-span-2 px-4 py-3 rounded-2xl bg-gradient-to-r from-pink-500 to-yellow-400 text-black font-semibold">Yuborish</button>
+      </form>
+
+      <div class="mt-6 flex gap-4 items-center text-sm text-indigo-200/80">
+        <div>Email: <a href="mailto:khushnura@example.uz" class="underline">khushnura@example.uz</a></div>
+        <div>|</div>
+        <div>Ijtimoiy: <a href="#" class="underline">Telegram</a>, <a href="#" class="underline">GitHub</a></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="max-w-6xl mx-auto px-6 py-8 text-center text-xs text-indigo-200/60">© 2025 Khushnura Gayratova — Barcha huquqlar himoyalangan</footer>
+
+</body>
+</html>
